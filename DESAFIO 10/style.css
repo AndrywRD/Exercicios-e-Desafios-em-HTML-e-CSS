@@ -1,0 +1,43 @@
+@charset "UTF-8";
+
+header {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    text-align: center;
+    background-image: linear-gradient(to bottom, #3AD07E, #1A5C38);
+    text-shadow: 1px 1px 1px black;
+}
+
+nav {
+    text-align: left;
+}
+
+body {
+    background-color: #84E1AD;
+}
+
+.conteudoprincipal {
+    background-color: white;
+    text-align: justify;
+    margin: auto;
+}
+
+h2 {
+    font-family: idroid;
+}
+
+section {
+    background-color: #C5EBD6;
+}
+
+h3 {
+    background-color: #2FA866;
+    color: white;
+    border-radius: 5px 5px 0px 0px;
+    padding: 5px;
+
+}
+
+.tituloverde {
+    background-image: linear-gradient(to right, #C8ECD7, white);
+}
